@@ -1,0 +1,6 @@
+{
+  "name": "Азбука Рекламы",
+  "description": "Производство наружной рекламы полного цикла: объемные буквы, лайтбоксы, неоновые вывески, стелы и фасады.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
